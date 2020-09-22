@@ -10,6 +10,5 @@ MySQL-Tuner-PHP is developed to run on PHP 7.3+ with the following PHP-extension
 - PDO for MySQL
 
 
-Installation on PhpStorm built-on PHP-server configuration
-==========================================================
+### Installation on PhpStorm built-on PHP-server configuration
 Currently under heavy development the script is only tested on PhpStorm 2020 on Windows 10, by using a locally installed PHP 7.3 NTS (64-bit).
